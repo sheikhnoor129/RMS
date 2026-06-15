@@ -1,0 +1,20 @@
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.csproj.CoreCompileInputs.cache
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.csproj.AssemblyReference.cache
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\bin\Debug\net8.0-windows\RentalManagement.Core.deps.json
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\bin\Debug\net8.0-windows\RentalManagement.Core.dll
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\bin\Debug\net8.0-windows\RentalManagement.Core.pdb
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.dll
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\refint\RentalManagement.Core.dll
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.pdb
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\ref\RentalManagement.Core.dll
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\bin\Debug\net8.0-windows\RentalManagement.Core.deps.json
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\bin\Debug\net8.0-windows\RentalManagement.Core.dll
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\bin\Debug\net8.0-windows\RentalManagement.Core.pdb
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.csproj.AssemblyReference.cache
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.csproj.CoreCompileInputs.cache
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.dll
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\refint\RentalManagement.Core.dll
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\RentalManagement.Core.pdb
+C:\Users\sheik\OneDrive\Desktop\Property Rental Management System\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0-windows\ref\RentalManagement.Core.dll

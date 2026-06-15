@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentalManagement.Core", "RentalManagement.Core\RentalManagement.Core.csproj", "{D8FCE09E-D866-4C10-85A3-9EE4B44A74F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentalManagement.WindowsApp", "RentalManagement.WindowsApp\RentalManagement.WindowsApp.csproj", "{7C4BF5A3-D130-4C9D-99EE-1DF8353A233F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8FCE09E-D866-4C10-85A3-9EE4B44A74F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8FCE09E-D866-4C10-85A3-9EE4B44A74F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8FCE09E-D866-4C10-85A3-9EE4B44A74F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8FCE09E-D866-4C10-85A3-9EE4B44A74F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C4BF5A3-D130-4C9D-99EE-1DF8353A233F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C4BF5A3-D130-4C9D-99EE-1DF8353A233F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C4BF5A3-D130-4C9D-99EE-1DF8353A233F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C4BF5A3-D130-4C9D-99EE-1DF8353A233F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

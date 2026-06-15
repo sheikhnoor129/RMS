@@ -1,0 +1,10 @@
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0\RentalManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0\RentalManagement.Core.csproj.CoreCompileInputs.cache
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0\RentalManagement.Core.csproj.AssemblyReference.cache
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\bin\Debug\net8.0\RentalManagement.Core.deps.json
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\bin\Debug\net8.0\RentalManagement.Core.dll
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\bin\Debug\net8.0\RentalManagement.Core.pdb
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0\RentalManagement.Core.dll
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0\refint\RentalManagement.Core.dll
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0\RentalManagement.Core.pdb
+C:\Users\Maaz Rao\Downloads\Property Rental Management System\RentalManagement.Core\obj\Debug\net8.0\ref\RentalManagement.Core.dll
